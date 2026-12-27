@@ -1,8 +1,11 @@
-def process_value(value):
-    """
-    Placeholder component function.
-
-    Replace this with your own component logic based on your chosen software system.
-    Your final component should include meaningful decision-making or processing logic.
-    """
-    return value
+def get_grade(mark):
+    if mark >= 70:
+        return "First"
+    elif mark >= 60:
+        return "2-1"
+    elif mark >= 50:
+        return "2-2"
+    elif mark >= 40:
+        return "Third"
+    else:
+        return "Fail"
